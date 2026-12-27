@@ -1,5 +1,5 @@
-# komet-releases
+# Komet releases
 
-Downloads and the update feed for Komet
+Downloads and the update feed for Komet, a Mac terminal for system administrators.
 
-Finished builds for Komet. The source is kept there.
+There are no versions here yet. They will appear in [Releases](../../releases), and `appcast.xml` is the feed Komet will check for updates.
